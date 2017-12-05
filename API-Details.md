@@ -23,7 +23,8 @@ $ curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id
 {"success":true,"events":[{"name":"Morning Pray","event_venue_name":"Dwarka community church, Amberhai","start_date":"2017-12-05","end_date":"2017-12-05","speaker_name":"Anil John","event_banner":"https://churchappapi.herokuapp.com/uploads/event/event_avtars/1/hope-and-happiness-1024x418.jpg"}]}
 
 ## Update user contact info [POST]
-```rubycurl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -d "first_name=first_name&last_name=last_name&contact_number=1212121212&contact_show=true/false" -X GET https://churchappapi.herokuapp.com/api/v1/users/contact_update
+```ruby
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -d "first_name=first_name&last_name=last_name&contact_number=1212121212&contact_show=true/false" -X GET https://churchappapi.herokuapp.com/api/v1/users/contact_update
 ```
 ### Response
 {"success":true,"first_name":"first_name","last_name":"last_name","contact_number":"contact_number","contact_show_to_all":true/false,"message":"Contact details updated successfully!"}
