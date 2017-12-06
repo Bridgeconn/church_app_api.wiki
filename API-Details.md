@@ -31,7 +31,7 @@ curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: 
 
 ## Get all contacts of users for same church [GET]
 ```ruby
-curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: ChurchApp_41241" -H "AUTH-TOKEN: 22c1ac2273a146e794e342c1b2802ac9" -X GET https://churchappapi.herokuapp.com/api/v1/users/get_user_contact
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -X GET https://churchappapi.herokuapp.com/api/v1/users/get_user_contact
 ```
 ### Response:
 {"success":true,"contacts":[{"name":"name","contact_number":"contact_number"}]}
