@@ -50,9 +50,16 @@ curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: 
 ### Response
 {"success":true,"video_list":[{"title":"title","url":"https://www.youtube.com/watch?v=CAc0K4nJgTw","added_date":"2018-01-11T07:50:11.000Z","author":"admin"},{"title":"title","url":"https://www.youtube.com/watch?v=CAc0K4nJgTw","added_date":"2018-01-11T16:40:20.000Z","author":"admin"}]}
 
+# Songs Search 
+```ruby
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -d "search=zdfsfd" -X GET http://localhost:3000/api/v1/church_apps/song_books
+```
+### Response 
+{"success":true,"songs":[{"title":"zdfsfd","lyrics":"sdfsedf","added_date":"2018-01-11T07:33:31.000Z","author":"admin"}]}
+
 # Search with Contact_number and Name
 ```ruby
-curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: ChurchApp_41241" -H "AUTH-TOKEN: 22c1ac2273a146e794e342c1b2802ac9" -d "search=1111111111/name" -X GET https://churchappapi.herokuapp.com/api/v1/users/get_user_contact
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -d "search=1111111111/name" -X GET https://churchappapi.herokuapp.com/api/v1/users/get_user_contact
 ```
 ### Response
 {"success":true,"contacts":[{"name":"name","contact_number":"1111111111","contact_info_public":true,"show_email":false}]}
