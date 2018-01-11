@@ -35,3 +35,17 @@ curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: 
 ```
 ### Response:
 {"success":true,"contacts":[{"name":"name","contact_number":"contact_number"}]}
+
+# Get Songs
+```ruby
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -X GET https://churchappapi.herokuapp.com/api/v1/church_apps/song_books
+```
+### Response
+{"success":true,"songs":[{"title":"title","lyrics":"lyrics","added_date":"2018-01-11T07:33:31.000Z","author":"Name"},{"title":"title","lyrics":"lyrics","added_date":"2018-01-11T08:45:56.000Z","author":"Name"}]}
+
+# Get Video urls
+```ruby
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -X GET https://churchappapi.herokuapp.com/api/v1/church_apps/video_streamings
+```
+### Response
+{"success":true,"video_list":[{"title":"title","url":"https://www.youtube.com/watch?v=CAc0K4nJgTw","added_date":"2018-01-11T07:50:11.000Z","author":"admin"},{"title":"title","url":"https://www.youtube.com/watch?v=CAc0K4nJgTw","added_date":"2018-01-11T16:40:20.000Z","author":"admin"}]}
