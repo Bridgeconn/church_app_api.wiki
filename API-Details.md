@@ -24,7 +24,7 @@ $ curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id
 
 ## Update user contact info [POST]
 ```ruby
-curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -d "first_name=first_name&last_name=last_name&contact_number=1212121212&contact_show=true/false&&show_email=true/false" -X POST https://churchappapi.herokuapp.com/api/v1/users/contact_update
+curl -i -H "Content-Type: application/x-www-form-urlencoded" -H "Church-App-Id: Church_App_ID" -H "AUTH-TOKEN: TOKEN" -d "first_name=first_name&last_name=last_name&contact_number=1212121212&contact_show=true/false&&show_email=true/false&show_email=true/false" -X POST https://churchappapi.herokuapp.com/api/v1/users/contact_update
 ```
 ### Response
 {"success":true,"first_name":"first_name","last_name":"last_name","contact_number":"contact_number","contact_show_to_all":true/false,"message":"Contact details updated successfully!"}
